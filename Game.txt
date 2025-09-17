@@ -1,0 +1,27 @@
+#Game Name :-
+Vechiel Destroyer
+
+#Concept :-
+Two players will play together and they has to destroy the target of each otehr's vechiel
+
+#Gameplay:-
+1.Each player will be provided with smae kind of vechiel and those vechiel will have a paper
+like target in their vechiel at front side which will have a certain life.
+
+2.They have to compete with each other and there will bw some computerised bots also which 
+will alsi tryu to destroy thir target.
+
+3.The plaers have to save their target and destroy other's target and teh alst survuver will win.
+
+#Unique Features:-
+There will be some computerised bots which will make the game more challenging and intresting.
+
+# Target Audience:-
+Age group= 10-20 years
+
+#Theme:-
+The background theme will be of a castle and the bots will be wearing outits like  a 
+solider.
+
+#Inspiration :-
+Takeshi's Castle
