@@ -1,0 +1,24 @@
+Concept:
+A fast-paced cyberpunk runner where players hack into systems while dodging firewalls and traps in a neon-drenched cityscape.
+
+Gameplay:
+Players sprint through procedurally generated tracks, collecting “code fragments” to unlock new powers and slow down enemy security drones. Each level gets faster and more complex.
+
+Unique Features:
+
+Real-time “hack mini-games” integrated into the running sections.
+
+Customizable avatar with upgradeable cyber-gear.
+
+Online leaderboards and daily challenges.
+
+Target Audience:
+Casual and competitive players, ages 12+. Fans of endless runners and futuristic aesthetics.
+
+Art Style & Theme:
+Bright neon, holographic effects, synthwave soundtrack.
+
+Inspiration:
+“Subway Surfers,” “Runner3,” and “Tron.”
+
+Tools/Platforms: Unity; mobile and browser.
