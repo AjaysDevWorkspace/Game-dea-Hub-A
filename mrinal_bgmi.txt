@@ -1,0 +1,39 @@
+Game Title
+
+Battlegrounds Mobile India (BGMI)
+
+Concept
+
+BGMI is a competitive battle royale game where players are dropped onto a vast map and must fight for survival. The objective is to be the last person or team standing while exploring, looting weapons, and strategically defeating opponents.
+
+Gameplay
+
+Players parachute onto a battleground and scavenge for weapons, vehicles, and supplies. The safe zone shrinks over time, forcing intense encounters as players move closer together. The last surviving individual or squad wins the match.
+
+Unique Features
+
+Realistic graphics and immersive gunplay mechanics.
+
+Multiple maps with diverse terrains (deserts, forests, urban cities).
+
+Wide range of vehicles and weapons with customization.
+
+Team-based gameplay with voice chat for coordination.
+
+Competitive ranked mode and frequent events with new challenges.
+
+Target Audience
+
+Teenagers and young adults (13–30 years) who enjoy fast-paced, competitive, and social gaming experiences. Ideal for players interested in esports, tactical shooters, and team-based strategy.
+
+Art Style & Theme
+
+A realistic and modern military theme with high-quality 3D environments. The tone is intense and survival-focused, but it also includes festive skins, character outfits, and seasonal event themes for variety.
+
+Inspiration
+
+Inspired by PUBG: Battlegrounds, BGMI adapts the global battle royale phenomenon for the Indian gaming community with localized features, events, and cultural references.
+
+Tools or Platforms (Optional)
+
+Built using Unreal Engine 4. Available primarily on Android and iOS mobile platforms, with esports competitions streamed widely on platforms like YouTube and Twitch.
