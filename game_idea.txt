@@ -1,0 +1,2 @@
+ANGRY BIRD!
+In this game the angry bird will move in forward direction and many obstacles will come in bewtween. The user have to make sure that the angry bird does not touch any of the obstacles and continues to move in forward direction. There will be stages from level 1 to 100 and each stage getting harder than the previous one!.
