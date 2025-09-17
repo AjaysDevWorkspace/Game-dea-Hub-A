@@ -1,0 +1,25 @@
+## Game Title
+Cancer Hunter
+
+## Concept
+Player is given a Assault Rifle and they are supposed to kill the cancer cells approaching
+them from all the sides.
+
+## Gameplay
+Players objective is to eliminate all cancer cells, the difficulty increases every level.
+
+## Unique Features
+The game is one of its kind and unique.
+
+## Target Audience
+Cancer Patients. We help them visualize winning against cancer.
+
+## Art Style & Theme
+No art theme in mind right now.
+
+## Inspiration
+You can't win if you lose mentally.
+
+## Tools or Platforms (Optional)
+Not yet.
+
